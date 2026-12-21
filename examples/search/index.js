@@ -80,4 +80,7 @@ app.get('/client.js', function(req, res){
     app.listen(3000);
     console.log('Express started on port 3000');
   }
-})();
+})().catch((err) => {
+  console.error('Unhandled error:', err);
+  process.exit(1);
+});
